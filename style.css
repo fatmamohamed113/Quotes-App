@@ -1,0 +1,56 @@
+
+body {
+  background-color: #ffffff; 
+  color: #000000; 
+  font-family: 'Times New Roman', Times, serif;
+  text-align: center;
+  margin: 8px;
+ 
+}
+ 
+h1 {
+  font-size: 80px;
+  font-family: Impact, sans-serif;
+  margin-bottom: 10px;
+    margin-top: 60px;  
+}
+
+
+p {
+  font-size: 35px;
+ margin: 50px 0 60px;  
+}
+ 
+
+button {
+    width: 250px;
+    height: 80px;
+    background-color:blue;
+    color: white;
+    border-color: black;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin-top: -20px;
+    padding-block: 1px;
+    padding-inline: 6px;
+    border-width: 2px;
+    
+}
+
+button:hover {
+  background-color: green;
+}
+
+#quoteOutput {
+  font-size: 35px;
+  margin-top: 40px;
+  min-height: 60px;
+}
+
+#authorOutput {
+  font-size: 35px;
+  margin-top: -50px;
+   
+}
